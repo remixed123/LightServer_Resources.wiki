@@ -18,14 +18,15 @@ The quickest way to understand what LightServer does, is to view the demos on Vi
 
 ## iOS Apps
 
-A number of iOS Apps have been developed that make controlling the lights super simple. These are being sold on the App Store for a minimal cost. The Apps include many months of hard works, so I hope you understand the need to include a small price. If you do not have an iOS device, or if you do not wish to purchase the iOS Apps, you can still control the lights via any web browser. Though some features, for example music synchronization are only possible via the iOS Apps. 
+A number of iOS Apps have been developed that make controlling the lights super simple. These are being sold on the App Store and include many months of hard works. If you do not have an iOS device, or if you do not wish to purchase the iOS Apps, you can still control the lights via any web browser. Though some features, for example music synchronization, microphone and other features are only possible via the iOS Apps. 
 
 LightKit is the main app, which has many features which are listed below. There is also LightTunes, which is a dedicated music synchronization app and LightDrum, which is an interactive Light and Drum App.
-What makes LightServer special is the Apps, which include 1000s of hours of coding to build Apps that make controlling RGB lights simple. 
+
+What makes LightServer special is the Apps, great care and much time was put into designing apps that make controlling RGB lights simple. 
 
 ##LightKit Feature Lists
 
-The main app is LightKit. This is the app that makes LightServer special and super simple to control. Here is an outlines of the LightKit feature list.
+The main app is LightKit. This is the app that makes LightServer special and extremely simple to control. Here is an outlines of the LightKit feature list.
 
 **Home:**
 
@@ -102,15 +103,6 @@ Here are links to the currently published Apps on the iOS App Store.
 
 If you do not have an iOS device, you can control via the LightServer with any web browser by loading LightServer’s internal webpages. Features are limited, but you can still do many things such as select the colors you want, select effects etc.
 
-## Software Required for Development
-
-If you would like to get involved in development, the source code to LightServer has been open sourced and placed in GitHub – https://github.com/remixed123/LightServer
-
-You will also need some tools and resources.
-
-1. **Code Composure Studio v6** – http://www.ti.com/tool/ccstudio 
-1. **CC3100 SDK (Software Development Kit)** - http://www.ti.com/tool/cc3100sdk 
-
 ## Hardware Items Required
 
 1. **Texas Instruments Tiva C LaunchPad** – https://store.ti.com/Tiva-C-LaunchPad.aspx 
@@ -128,7 +120,7 @@ You will also need some tools and resources.
 
 You will need to solder the components onto the LightServer BoosterPack, it is a relatively simple process as there are so few parts. 
 
-Please view the video here for details - YOUTUBE or VIMEO Video 
+Please view the video here for details - <INSERT YOUTUBE OR VIMEO VIDEO HERE SHOWING ASSEMBLY STEPS>
 
 ## Install LightServer Web Pages 
 
@@ -159,13 +151,9 @@ You will now need to assemble all the parts, which involves
 
 Here is an image of the completed assembled LightServer
 
-<insert photo of LightServer here> 
+<INSERT IMAGE OF ASSEMBLED LIGHTSERVER HERE> 
 
-## Install LightServer Application Firmware
-
-The application firmware can be installed by using the code or the binary, you will use different tools for these options. If you are not a programmer and are not wishing to make changes to the application code, then it is recommended that you following the **Binary Option** instructions below. If you are a programmer and want to make changes to the code or learn about the code, then follow the **Code Option** below.
-
-**Installing Application Firmware Binary Option**
+##Installing Application Firmware Binary##
 
 1. Make sure you have installed UniFlash (Texas Instruments Uniflash for TI Microcontrollers (MCU) and Sitara Processors Version). **Note:** There are 2 different versions of UniFlash, make sure you are using the correct one!
 1. Start UniFlash and open 
@@ -180,16 +168,6 @@ The application firmware can be installed by using the code or the binary, you w
 1. UniFlash will now program the LightServer Application to the Tiva C LaunchPad
 1. When it return "Operation Writing flash memory returned" you know it has successfully completed the process. 
 
-**Installing Application Firmware Code Option**
-
-**Note:** This is only required if you intend to develop the code, add features, alter lighting effects etc. To be able to control the lights using the iOS Apps, you will not need to follow these steps. It is assumed that you are experienced with an advanced IDE, as Code Composure Studio (CCS) is based on Eclipse IDE.
-
-1. Install the CC3100 Software Development Kit (SDK)
-1. Install Code Composure Studio (CCS) v6
-1. From within CCS, select View menu and CCS App Center Option.
-1. Install TI-RTOS for the Tiva C by checking the appropriate box
-1. Import the Project from the LightServer Repository - https://github.com/remixed123/LightServer
-1. Debug the Application by pressing the debug icon, this will also install the LightServer Application on the Tiva C LaunchPad
 ## Install iOS Apps
 
 If you would like to use the iOS apps, you can install them from the AppStore. Search on the following names to find the apps.
@@ -198,7 +176,7 @@ If you would like to use the iOS apps, you can install them from the AppStore. S
 * **LightTunes** - this is a specialty music synchronization app
 * **LightDrum** - this is a interactive app that creates lighting effects while playing a virtual drum
 
-**Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option.
+**Note:** All apps are iPhone versions, so if using an iPad make sure you select the iPhone Apps option when searching.
 
 ## Add LightServer to a Network
 
@@ -266,6 +244,6 @@ If you wish to add LightServer to your home Wifi network, this can be accomplish
 If you do not have a Wifi network available, or if you just prefer to. You can connect to LightServer directly, by placing LightServer into Access Point mode. Please see the steps below.
 
 1. Hold down button SW2 button on the Tiva C LaunchPad when you connect the power
-1. The LED on the Tiva C LaunchPad will not be lite Green
+1. The LED on the Tiva C LaunchPad will now be Green
 1. Use any device to connect to the Wifi Access Point you have just created, it will be called LightServerAP. You can do this via a computer or mobile device.
 1. You will now be able to configure the Lights, this can be done by pressing the Back button to return to the Home tab and then pressing the blue arrow next to your new device name. You can change the Device Name, Number of Lights and also the Chip Set and Color Order.
