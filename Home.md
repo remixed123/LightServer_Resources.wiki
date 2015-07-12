@@ -120,7 +120,10 @@ If you do not have an iOS device, you can control via the LightServer with any w
 
 You will need to solder the components onto the LightServer BoosterPack, it is a relatively simple process as there are so few parts. 
 
-Please view the video here for details - <INSERT YOUTUBE OR VIMEO VIDEO HERE SHOWING ASSEMBLY STEPS>
+![LightServer BoosterPack PCB](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-PCB.jpg)
+![LightServer BoosterPack Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Assembled.jpg)
+![LightServer BoosterPack and Tiva C LaunchPad correct orientation](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Orientation.jpg)
+![LightServer Fully Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Assembled.jpg)
 
 ## Install LightServer Web Pages 
 
