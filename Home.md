@@ -122,8 +122,6 @@ You will need to solder the components onto the LightServer BoosterPack, it is a
 
 ![LightServer BoosterPack PCB](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-PCB.jpg)
 ![LightServer BoosterPack Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Assembled.jpg)
-![LightServer BoosterPack and Tiva C LaunchPad correct orientation](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Orientation.jpg)
-![LightServer Fully Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Assembled.jpg)
 
 ## Install LightServer Web Pages 
 
@@ -154,7 +152,8 @@ You will now need to assemble all the parts, which involves
 
 Here is an image of the completed assembled LightServer
 
-<INSERT IMAGE OF ASSEMBLED LIGHTSERVER HERE> 
+![LightServer BoosterPack and Tiva C LaunchPad correct orientation](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Boost-Orientation.jpg)
+![LightServer Fully Assembled](https://github.com/remixed123/LightServer_Resources/blob/master/images/LS-Assembled.jpg)
 
 ##Installing Application Firmware Binary##
 
