@@ -109,7 +109,7 @@ If you do not have an iOS device, you can control via the LightServer with any w
 1. **Texas Instruments SimpleLink Wi-Fi CC3100 BoosterPack and Advanced Emulation BoosterPack** - https://store.ti.com/cc3100boost-cc31xxemuboost.aspx
 1. **LightServer BoosterPack**  - https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoost.zip (Press Raw to download)
 1. **LightServer BoosterPack BOM Items** – https://github.com/remixed123/LightServer_Resources/blob/master/LightServerBoostBOM.txt
-1. **RGB Lights (WS8212B)** - Recommended are Seeed Studios (http://www.seeedstudio.com/depot/LED-Strip-c-81_79/?ref=side) or Adafruit NeoPixels (https://www.adafruit.com/category/168)
+1. **RGB Lights (WS8212B)** - Recommended are Adafruit NeoPixels (https://www.adafruit.com/category/168) or Seeed Studios (http://www.seeedstudio.com/depot/LED-Strip-c-81_79/?ref=side)
 1. **5v Power Supply** - This will need a positive center. We recommend the following for many lights - https://www.adafruit.com/products/658 
 
 ***
