@@ -18,7 +18,7 @@ The quickest way to understand what LightServer does, is to view the demos on Vi
 
 ## iOS Apps
 
-A number of iOS Apps have been developed that make controlling the lights super simple. These are being sold on the App Store and include many months of hard works. If you do not have an iOS device, or if you do not wish to purchase the iOS Apps, you can still control the lights via any web browser. Though some features, for example music synchronization, microphone and other features are only possible via the iOS Apps. 
+A number of iOS Apps have been developed that make controlling the lights super simple. These are available from the Apple App Store. If you do not have an iOS device, or if you do not wish to purchase the iOS Apps, you can still control the lights via any web browser. Though some features, for example music synchronization, microphone and other features are only possible via the iOS Apps. 
 
 LightKit is the main app, which has many features which are listed below. There is also LightTunes, which is a dedicated music synchronization app and LightDrum, which is an interactive Light and Drum App.
 
